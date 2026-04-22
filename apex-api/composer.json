@@ -1,0 +1,18 @@
+{
+  "name": "apex/real-estate-api",
+  "description": "Apex Real Estate API with cache-based storage",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "slim/slim": "^4.12",
+    "slim/psr7": "^1.6",
+    "guzzlehttp/guzzle": "^7.8",
+    "predis/predis": "^2.2",
+    "vlucas/phpdotenv": "^5.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "Apex\\": "src/"
+    }
+  }
+}
